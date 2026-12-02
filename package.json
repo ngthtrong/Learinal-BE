@@ -18,7 +18,8 @@
     "test:watch": "jest --watch",
     "test:unit": "jest tests/unit --coverage",
     "test:integration": "jest tests/integration --coverage",
-    "test:ci": "jest --ci --coverage --maxWorkers=2"
+    "test:ci": "jest --ci --coverage --maxWorkers=2",
+    "start:render": "sh -c \"node src/worker.js & exec node src/server.js\""
   },
   "keywords": [],
   "author": "",
